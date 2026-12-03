@@ -1,0 +1,1545 @@
+{
+  "schema_version": "1.0.0",
+  "repo_slug": "book-skills-decision-learning",
+  "github_owner": "h3ro-dev",
+  "repo_name": "h3ro-dev/book-skills-decision-learning",
+  "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning",
+  "title": "Decision Science, Behavioral Economics & Learning Agent Skills",
+  "subtitle": "Twenty operational Agent Skills turning 34 foundational books on cognitive bias, structured decision-making, behavioral economics, probability & tail risk, scientific skepticism, and mastery science into repeatable SMB protocols.",
+  "license": "MIT",
+  "cluster": "decision-science-learning",
+  "skill_count": 20,
+  "books_covered_count": 34,
+  "book_coverage": [
+    {
+      "book_id": "15798078",
+      "title": "Decisive: How to Make Better Choices in Life and Work",
+      "author": "Chip Heath",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-wrap-protocol"
+      ],
+      "subsections_extracted": [
+        "Four Villains of Decision Making",
+        "Widen Options (Vanishing Options, Multitracking, Analogs)",
+        "Reality-Test (Consider Opposite, Zoom Out/In, Ooching)",
+        "Attain Distance (10/10/10, Core Priorities, Best-Friend Test)",
+        "Prepare to Be Wrong (Premortem, Preparade, Tripwires)"
+      ]
+    },
+    {
+      "book_id": "18770267",
+      "title": "Make It Stick: The Science of Successful Learning",
+      "author": "Peter C. Brown",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-make-it-stick-training"
+      ],
+      "subsections_extracted": [
+        "Retrieval Practice / Testing Effect (SSSS vs. STTT)",
+        "Breaking the Illusion of Fluency",
+        "Expanding Spaced Practice (1-5-16-42)",
+        "Interleaved & Varied Transfer (3-Rep Gate)",
+        "Desirable vs. Undesirable Difficulty (Scaffold + Repair)",
+        "Generation, Elaboration & Calibration"
+      ]
+    },
+    {
+      "book_id": "26312997",
+      "title": "Peak: Secrets from the New Science of Expertise",
+      "author": "K. Anders Ericsson",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-deliberate-practice"
+      ],
+      "subsections_extracted": [
+        "Naive vs. Purposeful vs. Deliberate Practice",
+        "15% Stretch-Zone Micro-Drills & Homeostasis Challenge",
+        "Building Expert Mental Representations",
+        "Immediate Corrective Feedback Loops",
+        "Escaping Arrested Development Plateaus"
+      ]
+    },
+    {
+      "book_id": "1713426",
+      "title": "Predictably Irrational: The Hidden Forces That Shape Our Decisions",
+      "author": "Dan Ariely",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-behavioral-pricing",
+        "decide-motivation-norms"
+      ],
+      "subsections_extracted": [
+        "Relativity & Asymmetric Dominance (3-Regime Decoy Effect)",
+        "Cost of Zero ($0 Price Cliff & Quality-Suspicion Limits)",
+        "Arbitrary Coherence & Initial Anchors",
+        "Social Norms vs. Market Norms & Norm Hysteresis",
+        "Expectations Shaping Experience & High Cost of Ownership"
+      ]
+    },
+    {
+      "book_id": "7783191",
+      "title": "The Invisible Gorilla: And Other Ways Our Intuitions Deceive Us",
+      "author": "Christopher Chabris",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-blind-spot-audit"
+      ],
+      "subsections_extracted": [
+        "Six Everyday Illusions (Attention, Memory, Confidence, Knowledge, Cause, Potential)",
+        "Inattentional Blindness & Round-2 Monkey Business",
+        "Change-Blindness Side-by-Side Diff Rule",
+        "Illusion of Explanatory Depth (IOED) Blank-Sheet Trace"
+      ]
+    },
+    {
+      "book_id": "7815744",
+      "title": "The Upside of Irrationality: The Unexpected Benefits of Defying Logic at Work and at Home",
+      "author": "Dan Ariely",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-motivation-norms"
+      ],
+      "subsections_extracted": [
+        "IKEA Effect (+63% Completion-Gated Co-Creation)",
+        "Sisyphus vs. Meaningful Work Condition (Exp. 1 & Exp. 2)",
+        "High-Stakes Cognitive Bonus Choking",
+        "Hedonic Adaptation"
+      ]
+    },
+    {
+      "book_id": "11468377",
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-system-bias-audit",
+        "decide-prospect-framing",
+        "decide-base-rate-forecasting"
+      ],
+      "subsections_extracted": [
+        "System 1/2, WYSIATI, Anchoring, Availability, Substitution & Halo",
+        "Prospect Theory, ~2x Loss Aversion, Fourfold Pattern & Endowment",
+        "Experiencing vs. Remembering Self (Peak-End Rule)",
+        "Base-Rate Neglect, Regression to the Mean & Meehl Formulas",
+        "Inside vs. Outside View & Reference-Class Forecasting"
+      ]
+    },
+    {
+      "book_id": "2527900",
+      "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+      "author": "Richard H. Thaler",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-choice-architecture-nudge"
+      ],
+      "subsections_extracted": [
+        "6-Point NUDGES Checklist (iNcentives, Understand mappings, Defaults, Give feedback, Expect error, Structure)",
+        "Opt-In vs. Opt-Out vs. Prompted Choice Defaults",
+        "Publicity Principle & Sludge vs. Nudge Guardrail",
+        "Save More Tomorrow (SMarT) Pre-Commitment"
+      ]
+    },
+    {
+      "book_id": "9754534",
+      "title": "The Believing Brain: From Ghosts and Gods to Politics and Conspiracies How We Construct Beliefs and Reinforce Them as Truths",
+      "author": "Michael Shermer",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-baloney-detection"
+      ],
+      "subsections_extracted": [
+        "Patternicity (Type I vs. Type II Error Asymmetry)",
+        "Agenticity (Intentional Plots vs. Blind Mechanics)",
+        "Belief-Dependent Realism (Belief First, Rationalization Second)",
+        "Hidden Null-Data Scan & Confirmation-Bias Red-Teaming"
+      ]
+    },
+    {
+      "book_id": "242472",
+      "title": "The Black Swan: The Impact of the Highly Improbable",
+      "author": "Nassim Nicholas Taleb",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-black-swan-barbell"
+      ],
+      "subsections_extracted": [
+        "Mediocristan vs. Extremistan Regime Classification",
+        "1,000-Day Turkey & Problem of Induction",
+        "Narrative Fallacy, Ludic Fallacy & Silent Evidence",
+        "Barbell Strategy (85-90% Bedrock + 10-15% Convex Wing)",
+        "Positive Black Swan Surface Area & Survival Redundancy"
+      ]
+    },
+    {
+      "book_id": "17349",
+      "title": "The Demon-Haunted World: Science as a Candle in the Dark",
+      "author": "Carl Sagan",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-baloney-detection"
+      ],
+      "subsections_extracted": [
+        "9-Tool Baloney Detection Kit (Independent Confirmation, Multiple Hypotheses, Quantification, Weakest Link, Occam's Razor)",
+        "Dragon in My Garage Falsifiability Test",
+        "Catalog of 20 Logical & Rhetorical Fallacies"
+      ]
+    },
+    {
+      "book_id": "18693669",
+      "title": "The Organized Mind: Thinking Straight in the Age of Information Overload",
+      "author": "Daniel J. Levitin",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-organized-mind-triage"
+      ],
+      "subsections_extracted": [
+        "4-Item Working-Memory Ceiling & Externalized Capture",
+        "Designated Physical/Digital Homes & Single-Touch 2-Min Triage",
+        "Central Executive vs. Mind-Wandering Mode Protection",
+        "Switching-Cost Batching, Decision-Fatigue Defaults & 4-Quadrant Triage"
+      ]
+    },
+    {
+      "book_id": "13133452",
+      "title": "The Power of Habit: Why We Do What We Do in Life and Business",
+      "author": "Charles Duhigg",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-keystone-habit-redesign"
+      ],
+      "subsections_extracted": [
+        "Basal-Ganglia Habit Loop (Cue -> Routine -> Reward + Craving)",
+        "4-Step Habit Diagnosis & 5 Universal Cue Categories",
+        "Golden Rule of Habit Change (+ Belief/Community Shield)",
+        "Keystone Habits & 14-Day Small Wins",
+        "Willpower Inflection-Point Scripts & Crisis-Driven Redesign"
+      ]
+    },
+    {
+      "book_id": "16043549",
+      "title": "Seeing What Others Don't: The Remarkable Ways We Gain Insights",
+      "author": "Gary Klein",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-insight-premortem"
+      ],
+      "subsections_extracted": [
+        "Two-Arrow Performance Model (Error Reduction vs. Insight)",
+        "Triple Path Model of Insight (Connections, Coincidences, Contradictions) + Creative Desperation",
+        "Recognition-Primed Decision Making (RPD)",
+        "Prospective-Hindsight Klein Premortem & ShadowBox Transfer"
+      ]
+    },
+    {
+      "book_id": "2272880",
+      "title": "The Drunkard's Walk: How Randomness Rules Our Lives",
+      "author": "Leonard Mlodinow",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-noise-vs-skill-audit"
+      ],
+      "subsections_extracted": [
+        "Bayes' Theorem Natural-Frequency Updating & Monty Hall Information Shifts",
+        "Small-Sample Variance & Law of Large Numbers",
+        "Random Streaks vs. Hot-Hand Illusions",
+        "Skill-vs-Luck Decomposition & Regression to the Mean"
+      ]
+    },
+    {
+      "book_id": "27158983",
+      "title": "Algorithms to Live By: The Computer Science of Human Decisions",
+      "author": "Brian Christian",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "decide-optimal-stopping-explore",
+        "decide-caching-scheduling"
+      ],
+      "subsections_extracted": [
+        "Optimal Stopping (37% Look-Then-Leap, Full-Info Threshold, 61% Partial Recall, Search Cost)",
+        "Explore/Exploit Multi-Armed Bandits (Horizon Split, UCB, Gittins Index, Restless Bandits)",
+        "Sorting vs. Searching & 3-Tier LRU / Noguchi Caching",
+        "Optimal Scheduling (WSJF/Smith's Rule, EDD, Moore, Priority Inheritance, Anti-Thrashing Interrupt Coalescing)",
+        "Overfitting, Regularization (Lasso) & Early Stopping"
+      ]
+    },
+    {
+      "book_id": "357666",
+      "title": "A Mind of Its Own: How Your Brain Distorts and Deceives",
+      "author": "Cordelia Fine",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-system-bias-audit"
+      ],
+      "subsections_extracted": [
+        "Vain, Emotional, Pigheaded & Deluded Ego Defenses",
+        "Self-Serving Attribution Bias (Credit Success to Skill, Blame Failure on Luck)"
+      ]
+    },
+    {
+      "book_id": "11213439",
+      "title": "Brain Bugs: How the Brain's Flaws Shape Our Lives",
+      "author": "Dean Buonomano",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-organized-mind-triage",
+        "decide-blind-spot-audit"
+      ],
+      "subsections_extracted": [
+        "Evolutionary Neural Trade-Offs & Associative Memory Interference",
+        "Numeracy & Scale Blindness Concrete Ratio Translation",
+        "Temporal Discounting & Attention Protection"
+      ]
+    },
+    {
+      "book_id": "6346975",
+      "title": "Moonwalking with Einstein: The Art and Science of Remembering Everything",
+      "author": "Joshua Foer",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-make-it-stick-training",
+        "decide-deliberate-practice"
+      ],
+      "subsections_extracted": [
+        "Baker/Baker Paradox (Concrete Associative Hooks Over Bare Labels)",
+        "Method of Loci (Spatial Memory Palace) & PAO Encoding",
+        "Escaping the OK Plateau via Timed Push-Past-Comfort Drills"
+      ]
+    },
+    {
+      "book_id": "56627",
+      "title": "Stumbling on Happiness",
+      "author": "Daniel Todd Gilbert",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-memory-surrogation"
+      ],
+      "subsections_extracted": [
+        "Four Flaws of Imagination (Filling-In, Leaving-Out, Presentism, Rationalization)",
+        "Impact Bias & Focalism Calibration",
+        "Psychological Immune System (Reversible vs. Irreversible Commitment)",
+        "Surrogation Interviews With People Already Living the Choice"
+      ]
+    },
+    {
+      "book_id": "13058637",
+      "title": "Subliminal: How Your Unconscious Mind Rules Your Behavior",
+      "author": "Leonard Mlodinow",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-system-bias-audit",
+        "decide-blind-spot-audit"
+      ],
+      "subsections_extracted": [
+        "Unconscious Packaging, Label & Halo Drift in Evaluation",
+        "Blind-Evaluation Scorecards & In-Group/Out-Group Safeguards",
+        "Pre-Frame Expectation Priors on Ambiguous Cues (Excluding Debunked Social Priming)"
+      ]
+    },
+    {
+      "book_id": "7634394",
+      "title": "The Hidden Brain: How Our Unconscious Minds Elect Presidents, Control Markets, Wage Wars, and Save Our Lives",
+      "author": "Shankar Vedantam",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-system-bias-audit"
+      ],
+      "subsections_extracted": [
+        "Implicit Association & Bystander/Social Conformity Pressures",
+        "Institutional Safeguards (Independent Pre-Votes & Structured Scorecards) Over Willpower"
+      ]
+    },
+    {
+      "book_id": "13035774",
+      "title": "This Will Make You Smarter: New Scientific Concepts to Improve Your Thinking",
+      "author": "John Brockman",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-steelman-mental-models"
+      ],
+      "subsections_extracted": [
+        "Multidisciplinary Scientific Mental-Model Latticework (Fermi Estimation, Umwelt, Stigmergy, Supervenience, Power Laws, Focusing Illusion, Cognitive Load)"
+      ]
+    },
+    {
+      "book_id": "40102",
+      "title": "Blink: The Power of Thinking Without Thinking",
+      "author": "Malcolm Gladwell",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-insight-premortem"
+      ],
+      "subsections_extracted": [
+        "Thin-Slicing (Isolating 2-4 Highest-Signal Predictive Cues)",
+        "Validated Frugal Decision Trees (Goldman ER Model)",
+        "Thin-Slicing Failure Modes (Implicit Bias & Acute-Stress Overload)"
+      ]
+    },
+    {
+      "book_id": "29610119",
+      "title": "The Memory Illusion: Remembering, Forgetting, and the Science of False Memory",
+      "author": "Julia Shaw",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-memory-surrogation"
+      ],
+      "subsections_extracted": [
+        "Reconstructive Memory & DRM False-Memory Paradigm",
+        "Loftus Leading-Verb Contamination & Source-Monitoring Errors",
+        "Confidence-Accuracy Dissociation & 10-Minute Contemporaneous Evidence Freeze"
+      ]
+    },
+    {
+      "book_id": "54218",
+      "title": "The Mismeasure of Man",
+      "author": "Stephen Jay Gould",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-noise-vs-skill-audit"
+      ],
+      "subsections_extracted": [
+        "Reification Fallacy (Unpacking Bogus Scalar Composite Scores)",
+        "Ranking Fallacy & Factor-Analysis Over-Interpretation",
+        "Data-Collection Confirmation Bias & Goodhart Counter-Metrics"
+      ]
+    },
+    {
+      "book_id": "5771014",
+      "title": "The Talent Code: Unlocking the Secret of Skill in Sports, Art, Music, Math, and Just About Everything Else",
+      "author": "Daniel Coyle",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-deliberate-practice"
+      ],
+      "subsections_extracted": [
+        "Deep Practice (Chunking, Slow-Motion Control, Error-Edge Myelin Insulation)",
+        "Ignition Primal Fuel Cues",
+        "Master Coaching High-Frequency 10-Second Micro-Adjustments"
+      ]
+    },
+    {
+      "book_id": "20754416",
+      "title": "Behavioral Economics When Psychology and Economics Collide",
+      "author": "Scott A. Huettel",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-prospect-framing",
+        "decide-choice-architecture-nudge"
+      ],
+      "subsections_extracted": [
+        "Dual-Valuation Neural Systems",
+        "Hyperbolic vs. Exponential Intertemporal Discounting & Pre-Commitment",
+        "Risk vs. Ambiguity Aversion"
+      ]
+    },
+    {
+      "book_id": "18378002",
+      "title": "Intuition Pumps and Other Tools for Thinking",
+      "author": "Daniel C. Dennett",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-steelman-mental-models"
+      ],
+      "subsections_extracted": [
+        "Rapoport's 4 Rules for Steelmanning Criticism",
+        "Deepity Detector (True-but-Trivial vs. Bold-but-False Split)",
+        "Boom Crutches, Reductio ad Absurdum & Occam's Razor"
+      ]
+    },
+    {
+      "book_id": "7799004",
+      "title": "Merchants of Doubt: How a Handful of Scientists Obscured the Truth on Issues from Tobacco Smoke to Global Warming",
+      "author": "Naomi Oreskes",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-baloney-detection"
+      ],
+      "subsections_extracted": [
+        "Concise 5-Point Defensive FUD Detector (Lone-Outlier Amplification, False Balance, Weaponized Uncertainty, Moving Goalposts, Undisclosed Sponsorship)"
+      ]
+    },
+    {
+      "book_id": "29430779",
+      "title": "Payoff: The Hidden Logic That Shapes Our Motivations (TED Books)",
+      "author": "Dan Ariely",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-motivation-norms"
+      ],
+      "subsections_extracted": [
+        "Five Core Workplace Intrinsic Motivators (Recognition, Ownership, Long-Term Commitment, Purpose, Enduring Value/Legacy)",
+        "Motivation Killers (Ignoring or Invalidating Completed Work)"
+      ]
+    },
+    {
+      "book_id": "15818399",
+      "title": "This Explains Everything: Deep, Beautiful, and Elegant Theories of How the World Works",
+      "author": "John Brockman",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "decide-steelman-mental-models"
+      ],
+      "subsections_extracted": [
+        "First-Principles Generative Explanation Test (Kolmogorov/Occam Compression Over Circular Labels)",
+        "Variation-Selection-Retention, Information Theory, Emergence, Network Effects & Game Theory"
+      ]
+    },
+    {
+      "book_id": "25387312",
+      "title": "NeuroLogic: The Brain's Hidden Rationale Behind Our Irrational Behavior",
+      "author": "Eliezer J. Sternberg",
+      "shelf": "read",
+      "tier": "tier-3-synthesis-lens",
+      "mapped_skills": [
+        "decide-system-bias-audit"
+      ],
+      "subsections_extracted": [
+        "Unconscious Rule-Following & Post-Hoc Confabulated Reasoning Check"
+      ]
+    },
+    {
+      "book_id": "3228917",
+      "title": "Outliers: The Story of Success",
+      "author": "Malcolm Gladwell",
+      "shelf": "read",
+      "tier": "tier-3-synthesis-lens",
+      "mapped_skills": [
+        "decide-noise-vs-skill-audit",
+        "decide-deliberate-practice"
+      ],
+      "subsections_extracted": [
+        "Cumulative Advantage (Matthew Effect) & Market-Timing Structural Tailwind Check",
+        "Nuancing the 10,000-Hour Rule With Ericsson's Deliberate-Practice & Practice-Access Requirements"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "slug": "decide-system-bias-audit",
+      "title": "System 1 / System 2 Pre-Flight Bias & Confabulation Audit",
+      "category": "Decision Architecture & Cognitive Hygiene",
+      "realm": "00005",
+      "source_author": "Daniel Kahneman; Cordelia Fine; Leonard Mlodinow; Shankar Vedantam; Eliezer J. Sternberg",
+      "source_work": "Thinking, Fast and Slow (Parts I-II: System 1/2, WYSIATI, Anchoring, Halo); A Mind of Its Own; Subliminal; The Hidden Brain; NeuroLogic",
+      "source_books": [
+        {
+          "book_id": "11468377",
+          "title": "Thinking, Fast and Slow",
+          "author": "Daniel Kahneman"
+        },
+        {
+          "book_id": "357666",
+          "title": "A Mind of Its Own: How Your Brain Distorts and Deceives",
+          "author": "Cordelia Fine"
+        },
+        {
+          "book_id": "13058637",
+          "title": "Subliminal: How Your Unconscious Mind Rules Your Behavior",
+          "author": "Leonard Mlodinow"
+        },
+        {
+          "book_id": "7634394",
+          "title": "The Hidden Brain: How Our Unconscious Minds Elect Presidents, Control Markets, Wage Wars, and Save Our Lives",
+          "author": "Shankar Vedantam"
+        },
+        {
+          "book_id": "25387312",
+          "title": "NeuroLogic: The Brain's Hidden Rationale Behind Our Irrational Behavior",
+          "author": "Eliezer J. Sternberg"
+        }
+      ],
+      "tagline": "Expose WYSIATI, anchoring, ego defenses, and post-hoc confabulation before approving high-stakes hires, vendors, or bets.",
+      "what_it_is": "A 5-step pre-flight cognitive bias audit that separates hard target questions from System 1 heuristic substitutions, scans six bias and confabulation traps, strips identifying labels for blind evaluation, and enforces silent independent pre-votes before group discussion.",
+      "when_to_use": "Use before approving major hires, agency retainers, capital bets, or quarterly retrospectives where intuition feels suspiciously confident or loud anchors dominate the room.",
+      "smb_problems_solved": [
+        "Eliminating charismatic halo bias in senior hiring via blind paid work samples and pre-locked scoring rubrics",
+        "Resetting inflated agency or vendor price anchors back to bottom-up unit economics",
+        "Stripping self-serving attribution bias ('skill for wins, luck for losses') out of quarterly retrospectives",
+        "Stopping HiPPO and social-conformity rubber-stamping through silent independent pre-vote tallies"
+      ],
+      "deliverables": [
+        "Target-Question vs. Heuristic-Substitution & WYSIATI Missing-Evidence Scan",
+        "Six-Trap Cognitive, Ego-Defense & Confabulation Severity Table",
+        "Blind-Evaluation & Locked Pre-Inspection Criteria Scorecard",
+        "Calibrated probability estimate with explicit falsifying reversal trigger"
+      ],
+      "triggers": [
+        "audit this decision for cognitive bias",
+        "run a System 1 System 2 pre-flight check",
+        "check this memo for WYSIATI and anchoring",
+        "design a blind hiring or vendor evaluation scorecard",
+        "strip self-serving bias from our retrospective",
+        "stop HiPPO group conformity in our review"
+      ],
+      "repo_path": "skills/decide-system-bias-audit/SKILL.md",
+      "supporting_files": [
+        "skills/decide-system-bias-audit/templates/pre-flight-bias-scorecard.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-wrap-protocol",
+      "title": "WRAP High-Stakes Decision Protocol (Options, Ooching & Tripwires)",
+      "category": "Decision Architecture & Cognitive Hygiene",
+      "realm": "00006",
+      "source_author": "Chip Heath & Dan Heath",
+      "source_work": "Decisive: How to Make Better Choices in Life and Work (Complete 4-Stage WRAP Framework)",
+      "source_books": [
+        {
+          "book_id": "15798078",
+          "title": "Decisive: How to Make Better Choices in Life and Work",
+          "author": "Chip Heath"
+        }
+      ],
+      "tagline": "Break binary yes/no traps with Vanishing Options, cheap 7-day Ooch experiments, 10/10/10 distance, and hard Tripwires.",
+      "what_it_is": "An end-to-end 4-stage WRAP decision studio defeating Narrow Framing, Confirmation Bias, Short-Term Emotion, and Overconfidence via Vanishing Options, Multitracking, Zoom Out/In, Ooching, 10/10/10, Best-Friend Advice, Premortem/Preparade Bookending, and quantitative Tripwires.",
+      "when_to_use": "Use whenever stuck in a binary 'whether or not' crossroads (lease, hire/fire, pivot, major capex, vendor exit) where emotion, confirmation bias, or overconfidence threatens capital.",
+      "smb_problems_solved": [
+        "Replacing bet-the-company leases or product builds with 3 parallel widened options and 14-day cheap Ooch pilots",
+        "Breaking confirmation bias by forcing disconfirming questions plus both outside-view base rates and close-up field proof",
+        "Resolving emotional sunk-cost deadlocks using 10/10/10 temporal distance and the Best-Friend / Fresh-CEO test",
+        "Installing automatic quantitative Tripwires and Preparade surge buffers so mistakes stop bleeding cash and 3x wins don't break delivery"
+      ],
+      "deliverables": [
+        "Widened 3+ Option Multitrack Portfolio (including Vanishing Options & hybrid inventions)",
+        "Zoom-Out Base Rate + Zoom-In Evidence & 7-14 Day Ooch Pilot Spec",
+        "10/10/10 Readout, Best-Friend Verdict & Explicit Stop-Doing Sacrifice",
+        "Premortem / Preparade Bookends and Hard Quantitative Tripwire Schedule"
+      ],
+      "triggers": [
+        "run the WRAP decision protocol",
+        "break out of a binary yes or no decision",
+        "design an ooch experiment before committing",
+        "set decision tripwires and bookends",
+        "apply 10/10/10 and vanishing options test",
+        "help me make a high-stakes business choice"
+      ],
+      "repo_path": "skills/decide-wrap-protocol/SKILL.md",
+      "supporting_files": [
+        "skills/decide-wrap-protocol/templates/wrap-decision-memo.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-insight-premortem",
+      "title": "Naturalistic Insight Mining, Premortem & Frugal Thin-Slice Engine",
+      "category": "Decision Architecture & Cognitive Hygiene",
+      "realm": null,
+      "source_author": "Gary Klein; Malcolm Gladwell",
+      "source_work": "Seeing What Others Don't (Triple Path Insight, RPD, Premortem, ShadowBox); Blink (Thin-Slicing & Frugal Decision Trees)",
+      "source_books": [
+        {
+          "book_id": "16043549",
+          "title": "Seeing What Others Don't: The Remarkable Ways We Gain Insights",
+          "author": "Gary Klein"
+        },
+        {
+          "book_id": "40102",
+          "title": "Blink: The Power of Thinking Without Thinking",
+          "author": "Malcolm Gladwell"
+        }
+      ],
+      "tagline": "Mine operational contradictions for breakthroughs, run silent Klein premortems, and distill 30-field bloat into validated 3-cue frugal trees.",
+      "what_it_is": "A naturalistic expertise protocol combining Gary Klein's Two-Arrow balance (Insight vs. Error Reduction), Triple Path Model (Connections, Coincidences, Contradictions + Creative Desperation), silent prospective-hindsight Premortems, and ShadowBox transfer with Malcolm Gladwell's bias-guarded 2-to-4-variable frugal thin-slice decision trees.",
+      "when_to_use": "Use when zero-error compliance blinds a team to breakthroughs, before major launches to surface silent frontline failure modes, or when bloated multi-factor scoring rubrics paralyze frontline triage.",
+      "smb_problems_solved": [
+        "Turning weird customer contradictions and workarounds into high-leverage positioning or product breakthroughs",
+        "Surfacing silent delivery and billing risks pre-launch via 15-minute independent Klein Premortems",
+        "Replacing clunky 25-field CRM/QA rubrics with backtested 3-variable frugal triage trees",
+        "Transferring founder and senior-operator intuition to new hires through ShadowBox edge-case vignettes"
+      ],
+      "deliverables": [
+        "Triple-Path Insight Discovery Log (Old Anchor -> New Anchor shifts)",
+        "Silent Klein Premortem Risk Matrix with pre-launch mitigations",
+        "Validated 2-to-4-Variable Frugal Decision Tree (Mermaid flowchart + bias guardrails)",
+        "ShadowBox Expert-Cue Micro-Scenario for onboarding transfer"
+      ],
+      "triggers": [
+        "run a Klein premortem before launch",
+        "mine anomalies and contradictions for insights",
+        "build a frugal 3-variable thin-slice decision tree",
+        "simplify our bloated scoring rubric",
+        "capture expert intuition with ShadowBox",
+        "seeing what others don't insight audit"
+      ],
+      "repo_path": "skills/decide-insight-premortem/SKILL.md",
+      "supporting_files": [
+        "skills/decide-insight-premortem/templates/insight-and-frugal-tree-canvas.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-organized-mind-triage",
+      "title": "Externalized Working Memory & Attention Triage System",
+      "category": "Decision Architecture & Cognitive Hygiene",
+      "realm": "00046",
+      "source_author": "Daniel J. Levitin; Dean Buonomano",
+      "source_work": "The Organized Mind (Externalizing Working Memory, Attentional Modes, Decision Fatigue); Brain Bugs (Numeracy & Temporal-Discounting Constraints)",
+      "source_books": [
+        {
+          "book_id": "18693669",
+          "title": "The Organized Mind: Thinking Straight in the Age of Information Overload",
+          "author": "Daniel J. Levitin"
+        },
+        {
+          "book_id": "11213439",
+          "title": "Brain Bugs: How the Brain's Flaws Shape Our Lives",
+          "author": "Dean Buonomano"
+        }
+      ],
+      "tagline": "Offload overloaded biological RAM into designated homes, separate deep-focus from batched comms, and fix scale-blind metrics.",
+      "what_it_is": "A cognitive-hygiene workspace protocol translating Levitin's 4-item working-memory ceiling, designated homes, single-touch 2-minute triage, Central Executive vs. Mind-Wandering mode protection, and decision-fatigue defaults alongside Buonomano's numeracy/scale-blindness and temporal-discounting fixes.",
+      "when_to_use": "Use when founders or teams drown in Slack interrupts, forgotten commitments, scattered files, afternoon decision fatigue, or unreadable scale-blind dashboards.",
+      "smb_problems_solved": [
+        "Reclaiming 10+ hours/week of deep executive and engineering focus by batching non-Sev1 Slack/email into fixed windows",
+        "Eliminating dropped client handoffs through a single capture funnel and Waiting-For external ledger",
+        "Cutting daily decision fatigue by converting recurring low-stakes approvals and agendas into pre-set defaults",
+        "Fixing numeracy and scale-blind reporting by rewriting abstract percentages into concrete dollar/hour/account equivalents"
+      ],
+      "deliverables": [
+        "Single-Capture & Designated-Home External Memory Map",
+        "Daily Central Executive / Batched Comms / Mind-Wandering Cadence with emergency bypass",
+        "Standing Decision-Fatigue Defaults List",
+        "Scale-Blindness Metric Rewrite Table"
+      ],
+      "triggers": [
+        "fix information overload and context switching",
+        "externalize working memory and build a capture system",
+        "reduce founder decision fatigue",
+        "design a deep work and batched comms cadence",
+        "fix numeracy and scale blindness in our reports",
+        "apply The Organized Mind to our workflow"
+      ],
+      "repo_path": "skills/decide-organized-mind-triage/SKILL.md",
+      "supporting_files": [
+        "skills/decide-organized-mind-triage/templates/cognitive-offload-architecture.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-prospect-framing",
+      "title": "Prospect Theory Risk Framing, Loss Aversion & Endowment Audit",
+      "category": "Behavioral Economics & Choice Design",
+      "realm": "00005",
+      "source_author": "Daniel Kahneman; Scott A. Huettel",
+      "source_work": "Thinking, Fast and Slow (Parts IV-V: Prospect Theory, Fourfold Pattern, Endowment, Peak-End); Behavioral Economics (Hyperbolic Discounting & Ambiguity Aversion)",
+      "source_books": [
+        {
+          "book_id": "11468377",
+          "title": "Thinking, Fast and Slow",
+          "author": "Daniel Kahneman"
+        },
+        {
+          "book_id": "20754416",
+          "title": "Behavioral Economics When Psychology and Economics Collide",
+          "author": "Scott A. Huettel"
+        }
+      ],
+      "tagline": "Diagnose reference-point shifts, loss-frame gambling, ambiguity stalls, and Peak-End memory flaws across offers and strategy.",
+      "what_it_is": "A behavioral framing and risk-audit protocol implementing Kahneman & Tversky's Prospect Theory value function, Fourfold Pattern of Risk Attitudes, Framing-Invariance test, ethical Endowment, and Peak-End Remembering-Self design paired with Huettel's hyperbolic-discounting and ambiguity-aversion remedies.",
+      "when_to_use": "Use when B2B gain-framed proposals stall, teams gamble desperately to avoid booking a sure loss on failing projects, prospects freeze on ambiguous scopes, or renewals suffer from flat endings.",
+      "smb_problems_solved": [
+        "Reframing sluggish B2B proposals around verified ongoing monthly cost of inaction rather than vague future gains",
+        "Stopping sunk-cost desperation gambling in the high-probability loss quadrant via clean stop-losses and reference resets",
+        "Removing prospect ambiguity paralysis and hyperbolic procrastination with transparent ranges and Day-1 visible wins",
+        "Lifting renewals and referrals by removing negative journey troughs and engineering a signature Peak + High-Note Ending"
+      ],
+      "deliverables": [
+        "Reference-Point Map & Gain-vs-Loss Framing-Invariance Audit",
+        "Fourfold Risk-Pattern Classification & Counter-Strategy Matrix",
+        "Ethical Endowment, Ambiguity-Removal & Hyperbolic-Discounting Plan",
+        "Peak-End Remembering-Self Customer Journey Upgrade"
+      ],
+      "triggers": [
+        "apply prospect theory and loss aversion to this offer",
+        "audit this decision using the fourfold pattern of risk",
+        "stop our team from gambling on a losing project",
+        "redesign our customer journey Peak and Ending",
+        "remove ambiguity aversion and hyperbolic stalling",
+        "check framing invariance on this proposal"
+      ],
+      "repo_path": "skills/decide-prospect-framing/SKILL.md",
+      "supporting_files": [
+        "skills/decide-prospect-framing/references/prospect-fourfold-playbook.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-behavioral-pricing",
+      "title": "Behavioral Pricing, Decoy Architecture & Zero-Price Design",
+      "category": "Behavioral Economics & Choice Design",
+      "realm": "00012",
+      "source_author": "Dan Ariely",
+      "source_work": "Predictably Irrational (Ch. 1 Relativity/Decoy, Ch. 2 Arbitrary Coherence, Ch. 3 Cost of Zero, Ch. 7 Ownership, Ch. 9 Expectations)",
+      "source_books": [
+        {
+          "book_id": "1713426",
+          "title": "Predictably Irrational: The Hidden Forces That Shape Our Decisions",
+          "author": "Dan Ariely"
+        }
+      ],
+      "tagline": "Architect ethical 3-tier pricing menus, harness or guard against the $0 price cliff, and audit vendor quotes as a buyer.",
+      "what_it_is": "A dual Seller/Buyer behavioral pricing protocol covering all three Asymmetric Dominance regimes (Cannibalization, Peak Dominance, Gimmick Reactance), the Zero-Price Cliff ($0 affect discontinuity & luxury quality-suspicion limits), Arbitrary Coherence anchor protection, Expectation craft alignment, and Buyer Cover-One-Option / One-Cent defense audits.",
+      "when_to_use": "Use when building or fixing 3-tier SaaS/agency pricing pages, deciding where $0/FREE belongs vs. paid diagnostics, protecting list anchors during promos, or auditing incoming vendor quotes.",
+      "smb_problems_solved": [
+        "Lifting ARPU and flagship tier clarity on 3-tier SaaS or service menus without predatory fake decoys",
+        "Replacing low-intent 'free consulting audits' (quality suspicion) with paid creditable diagnostics while using $0 cleanly on low-risk friction hooks",
+        "Preserving long-term Arbitrary Coherence list anchors by offering free onboarding bonuses instead of slashing base subscription rates",
+        "Saving 15-30% on vendor renewals using the Cover-One-Option and One-Cent Reality Check buyer audits"
+      ],
+      "deliverables": [
+        "3-Tier Relativity, Cannibalization & Gimmick-Reactance Matrix",
+        "Zero-Price Cliff Placement & Quality-Suspicion Boundary Plan",
+        "Arbitrary Coherence Anchor & Expectation-Craft Upgrade Checklist",
+        "Buyer Cover-One-Option & One-Cent Quote Defense Verdict"
+      ],
+      "triggers": [
+        "design a 3-tier behavioral pricing page",
+        "audit our pricing for decoy and cannibalization issues",
+        "should this offer be free or paid zero price cliff",
+        "run the cover-one-option audit on a vendor quote",
+        "protect our price anchor during a promotion",
+        "apply Predictably Irrational to pricing"
+      ],
+      "repo_path": "skills/decide-behavioral-pricing/SKILL.md",
+      "supporting_files": [
+        "skills/decide-behavioral-pricing/templates/pricing-tier-behavioral-audit.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-motivation-norms",
+      "title": "Intrinsic Motivation, Social-vs-Market Norms & Co-Creation Designer",
+      "category": "Behavioral Economics & Choice Design",
+      "realm": "00012",
+      "source_author": "Dan Ariely",
+      "source_work": "Predictably Irrational (Ch. 4 Social vs. Market Norms); The Upside of Irrationality (IKEA Effect, Sisyphus Condition, Bonus Choking); Payoff (5 Intrinsic Motivation Drivers)",
+      "source_books": [
+        {
+          "book_id": "1713426",
+          "title": "Predictably Irrational: The Hidden Forces That Shape Our Decisions",
+          "author": "Dan Ariely"
+        },
+        {
+          "book_id": "7815744",
+          "title": "The Upside of Irrationality: The Unexpected Benefits of Defying Logic at Work and at Home",
+          "author": "Dan Ariely"
+        },
+        {
+          "book_id": "29430779",
+          "title": "Payoff: The Hidden Logic That Shapes Our Motivations (TED Books)",
+          "author": "Dan Ariely"
+        }
+      ],
+      "tagline": "Firewall social goodwill from tiny cash/fines, eliminate Sisyphus ignored work, and build completion-gated IKEA onboarding.",
+      "what_it_is": "An incentive, culture, and onboarding architecture protocol combining Ariely's Two-Markets Firewall (preventing irreversible norm hysteresis from petty fines or tiny favor payments), Sisyphus work elimination, Payoff's 5 intrinsic drivers (Recognition, Ownership, Long-Term Commitment, Purpose, Enduring Legacy), and completion-gated IKEA Effect co-creation.",
+      "when_to_use": "Use when team morale drops despite fair wages, petty fines or tiny referral payouts backfire, completed deliverables get silently ignored, or passive customer onboarding fails to stick.",
+      "smb_problems_solved": [
+        "Rescuing agency or engineering morale by killing ignored Sisyphus reports and installing 10-second specific impact recognition",
+        "Fixing backfiring referral rewards or client late-fee policies that accidentally fractured social norms",
+        "Lifting SaaS and service Day-1 retention via 3-minute completion-guaranteed IKEA co-creation steps",
+        "Avoiding high-stakes cognitive bonus choking and founder IKEA overvaluation blindness"
+      ],
+      "deliverables": [
+        "Two-Markets Firewall Policy Audit (Pure Social vs. Clean Market separation)",
+        "Sisyphus Work Elimination & Payoff 5-Driver Ritual Plan",
+        "Completion-Gated IKEA Co-Creation Onboarding Blueprint",
+        "Cold-Outsider Founder Valuation Reality Check"
+      ],
+      "triggers": [
+        "audit our incentives for social vs market norms",
+        "eliminate Sisyphus tasks killing team motivation",
+        "apply Payoff 5 motivation drivers to our team",
+        "design IKEA effect co-creation onboarding",
+        "why did our small fine or cash reward backfire",
+        "fix team engagement without throwing bad bonuses at it"
+      ],
+      "repo_path": "skills/decide-motivation-norms/SKILL.md",
+      "supporting_files": [
+        "skills/decide-motivation-norms/templates/motivation-and-norms-audit.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-choice-architecture-nudge",
+      "title": "NUDGES Choice Architecture & Ethical Default Designer",
+      "category": "Behavioral Economics & Choice Design",
+      "realm": null,
+      "source_author": "Richard H. Thaler & Cass R. Sunstein; Scott A. Huettel",
+      "source_work": "Nudge (6-Point NUDGES Checklist, Smart Defaults, Sludge vs. Nudge, Save More Tomorrow); Behavioral Economics (Pre-Commitment)",
+      "source_books": [
+        {
+          "book_id": "2527900",
+          "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+          "author": "Richard H. Thaler"
+        },
+        {
+          "book_id": "20754416",
+          "title": "Behavioral Economics When Psychology and Economics Collide",
+          "author": "Scott A. Huettel"
+        }
+      ],
+      "tagline": "Redesign forms, onboarding, and internal SOPs with the 6-point NUDGES checklist and smart defaults while eliminating deceptive sludge.",
+      "what_it_is": "An ethical choice-environment engineering protocol running flows through the Publicity Principle anti-sludge gate, all six NUDGES levers (iNcentives, Understand mappings, Defaults, Give feedback, Expect error, Structure complex choices), friction cuts, and Save More Tomorrow (SMarT) future-gain pre-commitments.",
+      "when_to_use": "Use when users abandon complex forms or product menus, staff repeatedly ignore internal CRM/QA SOPs, or you want to remove manipulative sludge while lifting adoption cleanly.",
+      "smb_problems_solved": [
+        "Lifting internal CRM, QA, and security-hygiene compliance from ~35% to >90% via smart pre-filled defaults and inline feedback",
+        "Cutting self-serve onboarding drop-off in half by structuring 14+ blank choices into 3 curated tracks with plain outcome mappings",
+        "Automating SMB cash-reserve and tax savings via Save More Tomorrow commitments tied to future revenue growth",
+        "Preventing costly dispatch, invoicing, and email mistakes using post-completion forcing functions and Undo buffers"
+      ],
+      "deliverables": [
+        "Publicity Principle & Anti-Sludge Audit Gate",
+        "Complete 6-Point NUDGES Redesign Table",
+        "Friction-Cut & SMarT Pre-Commitment Specification",
+        "Adoption + Trust-Guardrail A/B Measurement Plan"
+      ],
+      "triggers": [
+        "audit this flow with the NUDGES checklist",
+        "design ethical choice architecture and smart defaults",
+        "remove sludge from our onboarding or checkout",
+        "fix low SOP compliance with better choice architecture",
+        "apply Save More Tomorrow pre-commitment",
+        "structure a complex multi-option product menu"
+      ],
+      "repo_path": "skills/decide-choice-architecture-nudge/SKILL.md",
+      "supporting_files": [
+        "skills/decide-choice-architecture-nudge/templates/nudges-flow-audit-sheet.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-base-rate-forecasting",
+      "title": "Outside-View Reference-Class Forecasting & Planning-Fallacy Guard",
+      "category": "Probability, Risk & Forecasting",
+      "realm": "00005",
+      "source_author": "Daniel Kahneman",
+      "source_work": "Thinking, Fast and Slow (Parts II-III: Base-Rate Neglect, Regression to the Mean, Meehl Algorithms, Inside vs. Outside View, Reference-Class Forecasting)",
+      "source_books": [
+        {
+          "book_id": "11468377",
+          "title": "Thinking, Fast and Slow",
+          "author": "Daniel Kahneman"
+        }
+      ],
+      "tagline": "Anchor timelines, budgets, and conversion bets to historical P50/P80 reference classes and simple linear formulas instead of optimistic inside views.",
+      "what_it_is": "A quantitative forecasting calibration protocol that quarantines Inside-View best-case estimates, executes Flyvbjerg & Kahneman's 3-step Reference-Class Forecast with regressive validity weighting, runs Bayesian prior-to-posterior updates, replaces noisy holistic predictions with 4-to-6-factor Meehl formulas, and guards against Regression-to-the-Mean illusions.",
+      "when_to_use": "Use before quoting fixed-fee projects, forecasting quarterly sales/hiring/launch dates, evaluating extreme outlier months, or replacing gut underwriting with mechanical checklists.",
+      "smb_problems_solved": [
+        "Ending chronic fixed-fee project overruns by quoting at historical Reference-Class P80 instead of optimistic inside-view floors",
+        "Stabilizing sales pipeline revenue forecasts using empirical stage base rates rather than rep gut percentages",
+        "Cutting costly mis-hires by replacing holistic 'vibe' decisions with 5-factor equal-weight mechanical scorecards",
+        "Stopping bad management reactions caused by mistaking natural regression to the mean for praise/punishment impact"
+      ],
+      "deliverables": [
+        "Quarantined Inside View vs. Empirical Reference-Class Distribution (P50 / P80 / P90)",
+        "Regressive Validity-Weighted Forecast & Bayesian Prior-to-Posterior Update",
+        "4-to-6-Factor Mechanical Meehl Scoring Formula with broken-leg override rule",
+        "Regression-to-the-Mean Check & Actuals Feedback Loop Log"
+      ],
+      "triggers": [
+        "run reference-class forecasting on this project",
+        "fix planning fallacy in our timeline or budget",
+        "apply outside view base rates to this forecast",
+        "build a simple Meehl scoring algorithm",
+        "check if this performance swing is regression to the mean",
+        "do a Bayesian base-rate update on this bet"
+      ],
+      "repo_path": "skills/decide-base-rate-forecasting/SKILL.md",
+      "supporting_files": [
+        "skills/decide-base-rate-forecasting/templates/reference-class-forecast-sheet.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-optimal-stopping-explore",
+      "title": "Optimal Stopping (37% Rule) & Explore-Exploit Portfolio Allocator",
+      "category": "Probability, Risk & Forecasting",
+      "realm": "00049",
+      "source_author": "Brian Christian & Tom Griffiths",
+      "source_work": "Algorithms to Live By (Ch. 1 Optimal Stopping & Ch. 2 Explore/Exploit Multi-Armed Bandits)",
+      "source_books": [
+        {
+          "book_id": "27158983",
+          "title": "Algorithms to Live By: The Computer Science of Human Decisions",
+          "author": "Brian Christian"
+        }
+      ],
+      "tagline": "Know mathematically when to stop interviewing or shopping (37% / threshold / recall rules) and how to split explore vs. exploit budgets by remaining horizon.",
+      "what_it_is": "An operational computer-science decision protocol implementing exact Optimal Stopping regimes (37% 1/e no-recall Look-Then-Leap, full-information declining thresholds, 61% partial-recall extension, search-cost reservation stopping) and Horizon-Dependent Explore/Exploit allocation via Upper Confidence Bound (UCB), Gittins Index intuition, and Restless-Bandit floors.",
+      "when_to_use": "Use when sequentially screening job candidates, leases, vendors, or acquisition targets—or splitting SMB marketing, outbound, and R&D budgets between new experiments and proven winners.",
+      "smb_problems_solved": [
+        "Setting exact calibration-vs-offer cutoffs in hiring and commercial real-estate searches so teams neither panic-commit nor lose top finalists",
+        "Cutting wasted A/B testing ad spend by 25-40% using dynamic Upper Confidence Bound (UCB) regret minimization",
+        "Shifting channel budgets cleanly from exploration to high-ROAS exploitation as seasonal peaks or runway horizons shorten",
+        "Maintaining a disciplined 10-15% restless-bandit floor so ad fatigue or market drift never blindside a core channel"
+      ],
+      "deliverables": [
+        "Regime-Matched Optimal Stopping Gate (Exact Look Count / Date + Leap Trigger)",
+        "Horizon-Calibrated Explore / Exploit Budget Split",
+        "Upper Confidence Bound (UCB) Arm Priority & Pruning Table",
+        "Dynamic Reallocation & Restless-Market Drift Guardrail"
+      ],
+      "triggers": [
+        "apply the 37 percent optimal stopping rule",
+        "when should we stop interviewing candidates or reviewing vendors",
+        "balance explore vs exploit in our marketing or R&D budget",
+        "replace static A/B tests with UCB multi-armed bandits",
+        "calculate look then leap cutoff for our search",
+        "adjust experiment spend for our remaining time horizon"
+      ],
+      "repo_path": "skills/decide-optimal-stopping-explore/SKILL.md",
+      "supporting_files": [
+        "skills/decide-optimal-stopping-explore/references/stopping-and-bandit-tables.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-caching-scheduling",
+      "title": "LRU Caching, Anti-Thrashing Queue Scheduling & Overfitting Guard",
+      "category": "Probability, Risk & Forecasting",
+      "realm": "00049",
+      "source_author": "Brian Christian & Tom Griffiths",
+      "source_work": "Algorithms to Live By (Ch. 3 Sorting, Ch. 4 Caching/LRU, Ch. 5 Scheduling/WSJF/Thrashing, Ch. 7 Overfitting/Regularization)",
+      "source_books": [
+        {
+          "book_id": "27158983",
+          "title": "Algorithms to Live By: The Computer Science of Human Decisions",
+          "author": "Brian Christian"
+        }
+      ],
+      "tagline": "Slash backlog wait times with Smith's Rule (WSJF) & Moore's Algorithm, kill thrashing, adopt LRU/Noguchi caching, and regularize overfitted SOPs.",
+      "what_it_is": "An operational throughput and knowledge-management protocol implementing optimal CS scheduling (Weighted Shortest Processing Time / Smith's Rule, Earliest Due Date, Moore's Algorithm, Priority Inheritance), anti-thrashing Interrupt Coalescing, 3-tier LRU/Noguchi caching (stopping wasteful over-sorting), and Lasso/Early-Stopping regularization against overfitted models and policies.",
+      "when_to_use": "Use when dev/ops/founder backlogs clog under FIFO chaos and constant thrashing, teams waste hours sorting nested folders, P1 projects stall on tiny blockers, or SOPs/forecasts overfit past noise.",
+      "smb_problems_solved": [
+        "Cutting average client and engineering ticket wait times by >50% using Smith's Rule (Value/Hours) and Moore's deadline deferral",
+        "Unblocking stalled high-priority revenue launches instantly via Priority Inheritance on forgotten micro-dependencies",
+        "Eliminating team thrashing with WIP caps, 90-minute protected slices, and coalesced interrupt windows",
+        "Ending wiki/Drive folder rot with 3-tier LRU/Noguchi caching and pruning overfitted one-off SOP rules"
+      ],
+      "deliverables": [
+        "Algorithmic Re-Ordered Task Queue (WSJF / EDD / Moore + Priority Inversions promoted)",
+        "Anti-Thrashing WIP Cap & Interrupt-Coalescing Schedule",
+        "3-Tier LRU / Noguchi Workspace & Knowledge Hierarchy",
+        "Overfitting & Regularization Pruner for bloated SOPs or models"
+      ],
+      "triggers": [
+        "prioritize this backlog with WSJF or Smith's rule",
+        "stop our team from thrashing under interrupts",
+        "fix priority inversion blocking our launch",
+        "organize our workspace or wiki with LRU Noguchi caching",
+        "audit our SOPs or forecast for overfitting",
+        "apply Algorithms to Live By scheduling rules"
+      ],
+      "repo_path": "skills/decide-caching-scheduling/SKILL.md",
+      "supporting_files": [
+        "skills/decide-caching-scheduling/templates/wsjf-and-cache-audit.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-black-swan-barbell",
+      "title": "Extremistan Tail-Risk Audit & Barbell Strategy Architect",
+      "category": "Probability, Risk & Forecasting",
+      "realm": "00050",
+      "source_author": "Nassim Nicholas Taleb",
+      "source_work": "The Black Swan: The Impact of the Highly Improbable (Mediocristan vs. Extremistan, 1,000-Day Turkey, Fallacies & Barbell Convexity)",
+      "source_books": [
+        {
+          "book_id": "242472",
+          "title": "The Black Swan: The Impact of the Highly Improbable",
+          "author": "Nassim Nicholas Taleb"
+        }
+      ],
+      "tagline": "Disarm 1,000-Day Turkey ruin risks and rebuild fragile middle exposure into an 85-90% bedrock + 10-15% convex-upside Barbell.",
+      "what_it_is": "A tail-risk survival and asymmetric-strategy protocol classifying business pillars into Mediocristan vs. Extremistan, hunting hidden 1,000-Day Turkey cliffs, scrubbing Silent Evidence / Ludic / Narrative fallacies, and restructuring cash, GTM, and R&D into Taleb's Barbell (85-90% zero-ruin bedrock + 10-15% capped-downside convex Positive Black Swan options).",
+      "when_to_use": "Use when stress-testing single-client, single-ad-platform, payment-rail, debt, or AI-disruption fragility, auditing survivorship-biased case studies, or structuring asymmetric R&D bets.",
+      "smb_problems_solved": [
+        "Disarming single-platform ad bans, payment freezes, or 45%-anchor-client cliffs before Day 1,001 hits payroll",
+        "Eliminating fragile debt-leveraged 'middle' bets that carry existential downside with capped upside",
+        "Funding 3-5 strictly loss-capped (<=3%) asymmetric options positioned to capture 10x+ Positive Black Swans",
+        "Protecting intentional cash and backup-rail redundancy against over-optimized zero-slack fragility"
+      ],
+      "deliverables": [
+        "Mediocristan vs. Extremistan & 1,000-Day Turkey Concentration Map",
+        "Silent Evidence, Ludic & Narrative Fallacy Audit",
+        "85-90% Bedrock / 0% Fragile Middle / 10-15% Convex Wing Barbell Blueprint",
+        "30-Day Existential Fragility Disarm & Serendipity Surface Plan"
+      ],
+      "triggers": [
+        "run a Black Swan tail-risk audit",
+        "build a Barbell strategy for our business",
+        "check our company for 1000-day turkey concentration risks",
+        "classify Mediocristan vs Extremistan exposures",
+        "design capped-downside convex positive Black Swan bets",
+        "audit this strategy for silent evidence and survivorship bias"
+      ],
+      "repo_path": "skills/decide-black-swan-barbell/SKILL.md",
+      "supporting_files": [
+        "skills/decide-black-swan-barbell/templates/barbell-exposure-matrix.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-noise-vs-skill-audit",
+      "title": "Bayesian KPI Noise Filter, Skill-vs-Luck & Metric Reification Audit",
+      "category": "Probability, Risk & Forecasting",
+      "realm": "00050",
+      "source_author": "Leonard Mlodinow; Stephen Jay Gould; Malcolm Gladwell",
+      "source_work": "The Drunkard's Walk (Bayes, Sample Variance, Random Streaks, Skill vs. Luck); The Mismeasure of Man (Reification & Ranking Fallacies); Outliers (Cumulative Advantage & Timing Windows)",
+      "source_books": [
+        {
+          "book_id": "2272880",
+          "title": "The Drunkard's Walk: How Randomness Rules Our Lives",
+          "author": "Leonard Mlodinow"
+        },
+        {
+          "book_id": "54218",
+          "title": "The Mismeasure of Man",
+          "author": "Stephen Jay Gould"
+        },
+        {
+          "book_id": "3228917",
+          "title": "Outliers: The Story of Success",
+          "author": "Malcolm Gladwell"
+        }
+      ],
+      "tagline": "Filter out small-sample streaks, false-positive alarm blowups, bogus reified composite scores, and structural timing tailwinds before acting.",
+      "what_it_is": "A statistical literacy and measurement-integrity audit pairing Mlodinow's binomial noise bands, multiple-testing checks, and 1,000-case natural-frequency Bayes grids with Gould's Reification/Goodhart metric decomposition and Gladwell's structural-tailwind / Matthew-Effect normalization.",
+      "when_to_use": "Use before killing or scaling an ad test on tiny clicks, promoting/firing on a 1-quarter streak, trusting a blended customer-health or psychometric score, or copying a competitor's lucky-wave playbook.",
+      "smb_problems_solved": [
+        "Stopping premature ad-creative kills and sales-script thrash caused by reacting to normal small-sample random streaks",
+        "Preventing alert fatigue by exposing 80%+ false-positive rates in low-base-rate churn or fraud detectors via 1,000-unit Bayes grids",
+        "Unpacking opaque reified 'Customer Health' or 'Culture Fit' scalar scores into raw orthogonal metrics with Goodhart counter-metrics",
+        "Separating true repeatable rep/channel skill from inherited territory or market-timing cumulative advantages"
+      ],
+      "deliverables": [
+        "Small-Sample 95% Noise Margin & Multiple-Testing Verdict",
+        "1,000-Case Natural-Frequency Bayesian Precision Grid",
+        "Gould Reification Unpacking & Goodhart Counter-Metric Table",
+        "Skill vs. Random Variance vs. Structural-Tailwind Decomposition"
+      ],
+      "triggers": [
+        "separate signal from random noise in these KPIs",
+        "check if this sales streak or A/B test is just luck",
+        "audit this composite health score for reification and Goodhart gaming",
+        "calculate real false-positive rate with Bayes theorem",
+        "decompose skill vs luck and structural timing tailwinds",
+        "run a Drunkard's Walk and Mismeasure of Man audit"
+      ],
+      "repo_path": "skills/decide-noise-vs-skill-audit/SKILL.md",
+      "supporting_files": [
+        "skills/decide-noise-vs-skill-audit/templates/kpi-noise-and-reification-audit.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-baloney-detection",
+      "title": "Baloney Detection Kit, Confirmation-Bias Red Team & FUD Detector",
+      "category": "Critical Thinking & Epistemic Rigor",
+      "realm": "00007",
+      "source_author": "Carl Sagan; Michael Shermer; Naomi Oreskes & Erik M. Conway",
+      "source_work": "The Demon-Haunted World (Baloney Detection Kit & 20 Fallacies); The Believing Brain (Patternicity, Agenticity, Null-Data Scan); Merchants of Doubt (Defensive FUD Checklist)",
+      "source_books": [
+        {
+          "book_id": "17349",
+          "title": "The Demon-Haunted World: Science as a Candle in the Dark",
+          "author": "Carl Sagan"
+        },
+        {
+          "book_id": "9754534",
+          "title": "The Believing Brain: From Ghosts and Gods to Politics and Conspiracies How We Construct Beliefs and Reinforce Them as Truths",
+          "author": "Michael Shermer"
+        },
+        {
+          "book_id": "7799004",
+          "title": "Merchants of Doubt: How a Handful of Scientists Obscured the Truth on Issues from Tobacco Smoke to Global Warming",
+          "author": "Naomi Oreskes"
+        }
+      ],
+      "tagline": "Vet bold vendor ROI pitches, founder pet beliefs, and competitor FUD against Sagan's 9-tool kit, Null-Data scans, and fallacy checks.",
+      "what_it_is": "An epistemic red-team protocol running claims through Shermer's Patternicity, Agenticity, and hidden Null-Data scan, Carl Sagan's complete 9-point Baloney Detection Kit (including Multiple Working Hypotheses, weakest chain link, and Dragon-in-My-Garage falsifiability), business fallacy screening, and a concise 5-point defensive FUD detector.",
+      "when_to_use": "Use when vetting aggressive AI/SaaS vendor ROI decks, stress-testing cherished internal founder theses before spending capital, or dismantling competitor FUD and cherry-picked whitepapers.",
+      "smb_problems_solved": [
+        "Catching cherry-picked case studies (Observational Selection) and unfalsifiable ROI claims before signing $50k+ software contracts",
+        "Red-teaming deeply held internal founder beliefs by surfacing buried Null Data and 3 competing working hypotheses",
+        "Exposing manufactured competitor FUD (lone outliers, false balance, weaponized uncertainty) calmly for sales teams",
+        "Replacing paranoid inter-department Agenticity ('they are sabotaging us') with testable workflow hypotheses"
+      ],
+      "deliverables": [
+        "Patternicity, Agenticity & Hidden Null-Data Audit",
+        "Completed 9-Point Sagan Baloney Detection Scorecard",
+        "Logical Fallacy & 5-Point Defensive FUD Detection Report",
+        "Epistemic Verdict + Minimum Controlled Holdout Pilot Gate"
+      ],
+      "triggers": [
+        "run Sagan's baloney detection kit on this pitch",
+        "red-team this founder belief for confirmation bias and patternicity",
+        "audit this vendor ROI claim for fallacies and missing null data",
+        "detect manufactured FUD and cherry-picking in this report",
+        "apply Dragon in My Garage falsifiability test",
+        "stress-test this claim before we spend budget"
+      ],
+      "repo_path": "skills/decide-baloney-detection/SKILL.md",
+      "supporting_files": [
+        "skills/decide-baloney-detection/references/baloney-kit-and-fud-checklist.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-blind-spot-audit",
+      "title": "Invisible Gorilla Blind-Spot & Illusion-of-Knowledge Audit",
+      "category": "Critical Thinking & Epistemic Rigor",
+      "realm": "00013",
+      "source_author": "Christopher Chabris & Daniel Simons; Dean Buonomano; Leonard Mlodinow",
+      "source_work": "The Invisible Gorilla (Six Everyday Illusions & IOED); Brain Bugs (Associative Blind Spots); Subliminal (Ambiguous Pre-Frame Context)",
+      "source_books": [
+        {
+          "book_id": "7783191",
+          "title": "The Invisible Gorilla: And Other Ways Our Intuitions Deceive Us",
+          "author": "Christopher Chabris"
+        },
+        {
+          "book_id": "11213439",
+          "title": "Brain Bugs: How the Brain's Flaws Shape Our Lives",
+          "author": "Dean Buonomano"
+        },
+        {
+          "book_id": "13058637",
+          "title": "Subliminal: How Your Unconscious Mind Rules Your Behavior",
+          "author": "Leonard Mlodinow"
+        }
+      ],
+      "tagline": "Spot off-court gorillas hidden by single-metric focus, force blank-sheet IOED mechanism traces, and install change-blindness diffs.",
+      "what_it_is": "A six-illusion operational QA audit executing Single-Metric Inattentional Blindness + Round-2 Monkey Business scans, Blank-Sheet Illusion-of-Explanatory-Depth (IOED) causal traces, mandatory Side-by-Side Change-Blindness diffs, Pre-Frame context inspection, and Confidence/Cause/Potential decoupling.",
+      "when_to_use": "Use when laser focus on one loud KPI hides emerging threats, before building complex specs everyone claims to 'understand', when checking revised contracts/configs, or when charismatic confidence overrides proof.",
+      "smb_problems_solved": [
+        "Spotting silent margin bleed, churn, or platform shifts walking across center court while everyone stares at top-line sales",
+        "Exposing hand-waved '[IOED GAP]' broken handoffs in product specs and automations in 20 minutes before engineering begins",
+        "Preventing expensive contract, pricing-sheet, and ad-budget mistakes via mandatory side-by-side diffs instead of eyeballing",
+        "Screening out charismatic bluffers in hiring and consulting pitches by decoupling confidence from blank-sheet mechanism proof"
+      ],
+      "deliverables": [
+        "Off-Court Gorilla & Round-2 Background Shift Scan",
+        "Blank-Sheet IOED Mechanism Walkthrough with flagged [IOED GAP]s",
+        "Six-Illusions & Pre-Frame Risk Remediation Table",
+        "Top 3 Immediate Blind-Spot Operational Closures"
+      ],
+      "triggers": [
+        "run an Invisible Gorilla blind-spot audit",
+        "test this plan for Illusion of Explanatory Depth IOED",
+        "check what we are missing outside our main KPI",
+        "audit our review process for change blindness",
+        "decouple presenter confidence from actual competence",
+        "check six cognitive illusions on this spec or dashboard"
+      ],
+      "repo_path": "skills/decide-blind-spot-audit/SKILL.md",
+      "supporting_files": [
+        "skills/decide-blind-spot-audit/templates/six-illusions-qa-audit.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-memory-surrogation",
+      "title": "Reconstructive Memory Audit & Surrogation Forecasting Check",
+      "category": "Critical Thinking & Epistemic Rigor",
+      "realm": "00057",
+      "source_author": "Julia Shaw; Daniel Todd Gilbert",
+      "source_work": "The Memory Illusion (Reconstructive Memory, DRM, Source Monitoring, Unleading Inquiry); Stumbling on Happiness (Four Imagination Flaws, Impact Bias, Immune System, Surrogation)",
+      "source_books": [
+        {
+          "book_id": "29610119",
+          "title": "The Memory Illusion: Remembering, Forgetting, and the Science of False Memory",
+          "author": "Julia Shaw"
+        },
+        {
+          "book_id": "56627",
+          "title": "Stumbling on Happiness",
+          "author": "Daniel Todd Gilbert"
+        }
+      ],
+      "tagline": "Freeze raw contemporaneous facts before memory drifts, scrub leading research prompts, and replace solo daydreaming with 3-5 real Surrogate interviews.",
+      "what_it_is": "A dual backward/forward reality-check protocol protecting postmortems, user research, and client disputes from false-memory splicing and leading-verb contamination (Julia Shaw / Loftus), while defeating Impact Bias, Presentism, and Imagination Flaws on big life/business pivots through uncurated Surrogation interviews and commitment calibration (Daniel Gilbert).",
+      "when_to_use": "Use during incident postmortems, client disputes, or customer discovery interviews—and before major strategic pivots, acquisitions, ERP switches, or relocations where you are guessing how the future will feel.",
+      "smb_problems_solved": [
+        "Ending conflicting 90%-confident 'who promised what' disputes via 10-minute raw log freezing and independent unleading interviews",
+        "Stopping founders from implanting false enthusiasm into customer discovery interviews through leading product questions",
+        "De-risking major pivots, franchises, or software migrations by interviewing 3-5 uncurated Surrogates already living the choice",
+        "Preventing acute Presentism bad calls during burnout or euphoria and resolving chronic reversible-trial second-guessing"
+      ],
+      "deliverables": [
+        "Primary-Artifact vs. Reconstructed-Recall Evidence Grade Table",
+        "Unleading Customer/Witness Prompt Rewrites & 10-Min Raw Freeze Rule",
+        "Presentism & Four-Imagination-Flaws Check",
+        "3-to-5 Uncurated Surrogate Interview Panel & Median Verdict"
+      ],
+      "triggers": [
+        "audit this postmortem or dispute for reconstructive memory drift",
+        "scrub leading questions from our customer interviews",
+        "run a Gilbert surrogation test before this big pivot",
+        "check our decision for impact bias and presentism",
+        "apply Stumbling on Happiness and Memory Illusion",
+        "separate raw evidence from confident eyewitness recall"
+      ],
+      "repo_path": "skills/decide-memory-surrogation/SKILL.md",
+      "supporting_files": [
+        "skills/decide-memory-surrogation/templates/surrogation-and-evidence-log.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-steelman-mental-models",
+      "title": "Rapoport's Steelmanning, Deepity Stripping & Scientific Mental-Model Matcher",
+      "category": "Critical Thinking & Epistemic Rigor",
+      "realm": null,
+      "source_author": "Daniel C. Dennett; John Brockman (Ed.)",
+      "source_work": "Intuition Pumps (Rapoport's Rules, Deepities, Boom Crutches, Reductio); This Will Make You Smarter & This Explains Everything (Multidisciplinary Scientific Mental Models)",
+      "source_books": [
+        {
+          "book_id": "18378002",
+          "title": "Intuition Pumps and Other Tools for Thinking",
+          "author": "Daniel C. Dennett"
+        },
+        {
+          "book_id": "13035774",
+          "title": "This Will Make You Smarter: New Scientific Concepts to Improve Your Thinking",
+          "author": "John Brockman"
+        },
+        {
+          "book_id": "15818399",
+          "title": "This Explains Everything: Deep, Beautiful, and Elegant Theories of How the World Works",
+          "author": "John Brockman"
+        }
+      ],
+      "tagline": "Break polarized debates with Rapoport's 4-rule steelman, strip buzzword deepities, and crack stuck problems with 3-5 scientific mental models.",
+      "what_it_is": "A precision reasoning protocol pairing Dennett's Rapoport's Rules for steelmanning, Deepity/Boom-Crutch scrubbing, and Reductio ad Absurdum with a 12-model scientific latticework (Fermi Estimation, Umwelt, Stigmergy, Kolmogorov Compression, Game Theory, Natural Selection, Information Theory, Emergence) that forces generative causal explanations over circular buzzwords.",
+      "when_to_use": "Use when leadership debates devolve into strawmanning, strategy decks hide behind impressive-sounding deepities or circular diagnoses, or a stubborn business bottleneck needs fresh cross-domain scientific framing.",
+      "smb_problems_solved": [
+        "Resolving co-founder or Sales-vs-Ops deadlocks fast by requiring a genuine 4-rule Rapoport steelman before rebuttal",
+        "Stripping empty agency or consultant buzzwords ('brand resonance', 'synergy') into falsifiable causal claims via the Deepity Split",
+        "Cutting recurring status meetings by applying Stigmergy (coordinating through shared visible work artifacts)",
+        "Rewriting invisible product messaging via Umwelt and sizing opportunities in 2 minutes via Fermi bounds"
+      ],
+      "deliverables": [
+        "Completed 4-Rule Rapoport Steelman & Surgical Reductio Critique",
+        "Deepity & Circular-Diagnosis Scrubber Table",
+        "3-to-5 Cross-Domain Scientific Mental-Model Breakthrough Scan",
+        "Compressed First-Principles Generative Hypothesis & 7-Day Test"
+      ],
+      "triggers": [
+        "run Rapoport's rules to steelman this debate",
+        "strip deepities and buzzwords from this strategy deck",
+        "match scientific mental models to this stuck problem",
+        "test whether this root cause is a real generative explanation",
+        "apply Fermi estimation, Umwelt, and Stigmergy to our workflow",
+        "use Intuition Pumps and Brockman scientific concepts"
+      ],
+      "repo_path": "skills/decide-steelman-mental-models/SKILL.md",
+      "supporting_files": [
+        "skills/decide-steelman-mental-models/references/scientific-mental-models-index.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-make-it-stick-training",
+      "title": "Retrieval, Spaced & Interleaved Training / Onboarding Designer",
+      "category": "Learning, Mastery & Habit Systems",
+      "realm": "00021",
+      "source_author": "Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel; Joshua Foer",
+      "source_work": "Make It Stick (Retrieval Practice, 1-5-16-42 Spacing, Interleaving, Desirable Difficulties, Generation); Moonwalking with Einstein (Baker/Baker & Method of Loci)",
+      "source_books": [
+        {
+          "book_id": "18770267",
+          "title": "Make It Stick: The Science of Successful Learning",
+          "author": "Peter C. Brown"
+        },
+        {
+          "book_id": "6346975",
+          "title": "Moonwalking with Einstein: The Art and Science of Remembering Everything",
+          "author": "Joshua Foer"
+        }
+      ],
+      "tagline": "Turn passive SOPs and onboarding videos into closed-book retrieval drills, 1-5-16-42 spaced check-ins, shuffled interleaved transfer decks, and spatial memory hooks.",
+      "what_it_is": "An evidence-based instructional design engine replacing Illusion-of-Fluency rereading and blocked drills with Generation -> Closed-Book Retrieval -> Immediate Repair loops, Cepeda-calibrated 1-5-16-42 expanding spaced repetition, 3-rep-gate Shuffled Interleaved diagnosis decks (3.15x blind transfer), and Foer's Baker/Baker + Memory Palace encoding.",
+      "when_to_use": "Use when building or fixing new-hire onboarding, sales-objection training, technical support certifications, compliance modules, or note-free executive talks.",
+      "smb_problems_solved": [
+        "Cutting new-hire ramp time in half by replacing 2-week video binges with active retrieval and shuffled real-ticket transfer decks",
+        "Training sales reps to diagnose mixed live objections automatically instead of stalling after chapter-blocked practice",
+        "Ending annual read-and-forget compliance fatigue with 3-minute quarterly spaced scenario checks",
+        "Anchoring keynotes, pitches, and critical SOP sequences for crisp cold recall via Baker/Baker hooks and a 5-locus palace"
+      ],
+      "deliverables": [
+        "Fluency-Trap Audit & Blind-Transfer Certification Criteria",
+        "Generate -> Retrieve -> Immediate Repair Module Spec",
+        "1-5-16-42 Expanding Spaced-Repetition Calendar Schedule",
+        "Shuffled Interleaved Scenario Deck + 5-Locus Memory Palace Anchor"
+      ],
+      "triggers": [
+        "redesign our onboarding using Make It Stick",
+        "turn this SOP or training video into retrieval practice",
+        "build a spaced repetition and interleaved training plan",
+        "break the illusion of fluency in team training",
+        "encode this pitch or checklist with a memory palace",
+        "create shuffled mixed-scenario sales or support drills"
+      ],
+      "repo_path": "skills/decide-make-it-stick-training/SKILL.md",
+      "supporting_files": [
+        "skills/decide-make-it-stick-training/templates/onboarding-retrieval-blueprint.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-deliberate-practice",
+      "title": "Deliberate Practice, Mental-Representation & Master Coaching Builder",
+      "category": "Learning, Mastery & Habit Systems",
+      "realm": "00056",
+      "source_author": "K. Anders Ericsson & Robert Pool; Daniel Coyle; Joshua Foer; Malcolm Gladwell",
+      "source_work": "Peak (Deliberate Practice & Mental Representations); The Talent Code (Deep Practice, Myelin, Ignition, Master Coaching); Moonwalking with Einstein (OK Plateau); Outliers (10,000-Hour Nuance & Structural Access)",
+      "source_books": [
+        {
+          "book_id": "26312997",
+          "title": "Peak: Secrets from the New Science of Expertise",
+          "author": "K. Anders Ericsson"
+        },
+        {
+          "book_id": "5771014",
+          "title": "The Talent Code: Unlocking the Secret of Skill in Sports, Art, Music, Math, and Just About Everything Else",
+          "author": "Daniel Coyle"
+        },
+        {
+          "book_id": "6346975",
+          "title": "Moonwalking with Einstein: The Art and Science of Remembering Everything",
+          "author": "Joshua Foer"
+        },
+        {
+          "book_id": "3228917",
+          "title": "Outliers: The Story of Success",
+          "author": "Malcolm Gladwell"
+        }
+      ],
+      "tagline": "Break autopilot OK Plateaus with atomic micro-skill 15% stretch drills, expert Gold/Mediocre mental representations, and 10-second Master Coaching cues.",
+      "what_it_is": "An expertise-engineering protocol slicing plateaued roles into atomic 2-minute bottleneck chunks, installing explicit expert Mental Representations via Gold vs. Mediocre exemplars, running protected off-stage ~15%-error Deep Practice stretch drills with immediate seam resets, and wiring Coyle's Ignition + Master Coaching alongside structural practice-time access.",
+      "when_to_use": "Use when tenured sales reps, engineers, technicians, or founders have hit a flat performance plateau, when replacing vague annual reviews with high-frequency skill coaching, or when ramping elite craft fast.",
+      "smb_problems_solved": [
+        "Lifting plateaued B2B sales discovery conversion by isolating and stretch-drilling the single 3-minute qualification seam weekly",
+        "Accelerating junior-to-mid developer and analyst ramp via 4-marker Mental Representation rubrics and slow-motion debugging drills",
+        "Slashing field-service and support callbacks by drilling high-failure diagnostic chunks off-stage with instant corrective cues",
+        "Replacing useless annual 'be more strategic' reviews with 10-second single-lever Master Coaching adjustments"
+      ],
+      "deliverables": [
+        "OK-Plateau Diagnosis & Atomic Bottleneck Micro-Skill Selection",
+        "Explicit Mental-Representation Expert Rubric (Gold vs. Mediocre markers)",
+        "Protected 25-Minute Weekly 15%-Stretch Deep-Practice Drill Plan",
+        "10-Second Master Coaching Protocol, Ignition Anchor & Escalation Gate"
+      ],
+      "triggers": [
+        "design a deliberate practice drill for this skill",
+        "break past an OK plateau in sales or engineering",
+        "build an expert mental representation rubric",
+        "replace annual reviews with Master Coaching micro-feedback",
+        "apply Peak and The Talent Code to level up our team",
+        "fix arrested development in tenured performers"
+      ],
+      "repo_path": "skills/decide-deliberate-practice/SKILL.md",
+      "supporting_files": [
+        "skills/decide-deliberate-practice/templates/deliberate-practice-drill-sheet.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    },
+    {
+      "slug": "decide-keystone-habit-redesign",
+      "title": "Cue-Routine-Reward & Keystone Habit System Architect",
+      "category": "Learning, Mastery & Habit Systems",
+      "realm": "00056",
+      "source_author": "Charles Duhigg",
+      "source_work": "The Power of Habit (Habit Loop, 4-Step Diagnosis, 5 Cue Categories, Golden Rule of Habit Change, Keystone Habits, Inflection Points & Crisis Redesign)",
+      "source_books": [
+        {
+          "book_id": "13133452",
+          "title": "The Power of Habit: Why We Do What We Do in Life and Business",
+          "author": "Charles Duhigg"
+        }
+      ],
+      "tagline": "Diagnose the invariant cue and true craving behind broken routines, apply the Golden Rule gear swap, and install 1 high-leverage Keystone Habit.",
+      "what_it_is": "An individual and organizational habit-engineering protocol executing Duhigg's 4-step diagnosis (routine, reward experiments, 5-category cue isolation, explicit plan), the Golden Rule of Habit Change (keep cue and genuine reward, swap only the middle routine + belief/community shield), single Keystone Habit selection for 14-day Small Wins, and pre-rehearsed high-stress Inflection-Point scripts.",
+      "when_to_use": "Use when teams repeatedly skip QA, CRM, or update rituals despite reminders, when founders relapse into reactive distraction under stress, or when installing a company-wide keystone discipline or leveraging a post-crisis reset window.",
+      "smb_problems_solved": [
+        "Fixing Friday-afternoon QA skipping or messy handoffs by preserving the team's genuine relief reward while swapping the timing/routine",
+        "Installing one 5-minute daily quality Keystone Habit (Alcoa model) that organically pulls scoping, QA, and onboarding into alignment",
+        "Rewiring founder compulsive Slack/inbox checking triggered by hard-task cognitive friction without relying on brittle willpower",
+        "Converting a painful client churn or outage into a clean 72-hour Crisis-Driven routine reset across departments"
+      ],
+      "deliverables": [
+        "5-Category Invariant Cue & Reward-Experiment Diagnosis",
+        "Golden Rule Gear-Swap Loop Diagram & Implementation Plan",
+        "Single 30-Day Organizational Keystone Habit & 14-Day Small-Win Spec",
+        "High-Stress Inflection-Point 3-Step Response Script"
+      ],
+      "triggers": [
+        "redesign this broken team habit using cue routine reward",
+        "apply The Power of Habit golden rule gear swap",
+        "pick one keystone habit to fix our operations",
+        "diagnose why our team keeps skipping QA or CRM updates",
+        "write an inflection-point willpower script for stress",
+        "use a crisis window to reset bad organizational routines"
+      ],
+      "repo_path": "skills/decide-keystone-habit-redesign/SKILL.md",
+      "supporting_files": [
+        "skills/decide-keystone-habit-redesign/templates/habit-loop-redesign-sheet.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-decision-learning",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-decision-learning"
+    }
+  ]
+}
